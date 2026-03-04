@@ -1,0 +1,18 @@
+/* _fonts.scss */
+
+//英文字体
+@font-face {
+  font-family: 'MuseumFont';
+  src: url('/fonts/WaitingfortheSunrise-Regular.woff2')
+  format('woff2');
+
+  font-display: swap;
+
+  /* 英文 + 数字 + 常见符号 */
+  unicode-range:
+          U+0000-00FF,
+          U+0100-024F;
+}
+
+
+

@@ -1,0 +1,18 @@
+//汇总入口
+
+// src/assets/styles/main.scss
+@use './index.scss' as *;
+
+body {
+  font-family: $font-base;
+  font-size: $font-size-base;
+  color: $color-text;
+  background-color: $color-background;
+}
+
+
+/* 首屏禁用动画，直到 hydrated */
+html:not(.hydrated) * {
+  transition: none !important;
+  animation: none !important; /* 可选，如果有动画也要禁掉 */
+}

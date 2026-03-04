@@ -1,0 +1,14 @@
+//常用 mixins
+
+
+/* src/assets/styles/_mixins.scss */
+
+@mixin center-flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin responsive-font($min, $max) {
+  font-size: clamp($min, 2vw, $max);
+}

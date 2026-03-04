@@ -1,0 +1,31 @@
+// 先引入工具
+@forward 'abstracts/variables';
+@forward 'abstracts/mixins';
+
+// 然后基础样式
+@forward 'base/reset';     // 再补充性清除样式，更干净
+
+// 字体和基础结构
+@forward 'base/fonts';
+@forward 'base/base';
+
+
+
+
+//📁 abstracts/ （抽象工具类）
+//文件名	                   作用
+// _variables.scss	       所有全局变量（颜色、字体、边距、断点等），比如 $primary-color, $font-base。
+//_mixins.scss	           可复用的 mixin 工具，例如 @mixin center-flex。
+//_functions.scss            Sass 函数，例如颜色计算、单位转换等（可选）
+//
+//📌 没有输出样式，只提供工具、变量、函数。
+
+
+
+
+//📁 base/ （基础样式层）
+//文件名	               作用
+//_normalize.scss	       引入第三方 normalize.css，用 @use 'normalize.css'; 方式统一浏览器默认样式。
+//_reset.scss	           定义样式清除器，清除默认 margin、padding、button 默认边框等，提升一致性。
+//_fonts.scss	           引入 @font-face 自定义字体，例如你的 Slidefu 字体。
+//_base.scss	           设置 body 字体、文字颜色、背景色、基础字号等，全局的通用结构样式。

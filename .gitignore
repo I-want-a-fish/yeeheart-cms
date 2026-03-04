@@ -1,0 +1,55 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# dotenv
+.env*
+
+# bundle analyze report
+stats.html
+*.stats.html
+report.html
+analyze.html
+
+
+# analysis artifacts
+*.html
+!index.html
+
+
+# temp build artifacts
+**/temp/
+**/.temp/
+**/tmp/
+
+
+# 字体切片输出（生成文件，不提交）
+public/fonts/museum/*
+
+# 字体生成 CSS（自动生成，不提交）
+src/assets/styles/base/_museum-font.scss
+
+# Python 虚拟环境（如果有）
+venv/
+.env
