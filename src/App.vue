@@ -11,7 +11,7 @@
 
 <script setup>
 import { useRouter } from 'vue-router'
-import { ref, onErrorCaptured } from 'vue'
+import { ref } from 'vue'
 import LoadingSpinner from '@/components/common/LoadingSpinner.vue'
 
 

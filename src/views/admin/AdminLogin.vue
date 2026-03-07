@@ -88,7 +88,7 @@ const handleLogin = async () => {
     localStorage.setItem('adminUsername', username);
 
     message.success('登录成功');
-    router.push('/dashboard');
+    router.push('/admin/dashboard');
   } catch (err) {
     console.error(err);
     message.error(err.response?.data?.error || '登录失败');

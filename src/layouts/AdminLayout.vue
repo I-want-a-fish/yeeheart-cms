@@ -40,7 +40,7 @@
     <!-- 内容区 -->
     <a-layout class="main-layout">
       <a-layout-header class="header">
-        <div class="header-left">yeeheart 台管理系统</div>
+        <div class="header-left">yeeheart后台管理系统</div>
         <div class="header-right">当前账号: {{ adminUsername }}</div>
       </a-layout-header>
 
@@ -93,7 +93,7 @@ const handleLogout = () => {
   localStorage.removeItem('adminUsername');
   sessionStorage.removeItem('adminToken');
   sessionStorage.removeItem('adminUsername');
-  router.push('/login');
+  router.push('/admin/login');
 };
 
 
@@ -215,7 +215,6 @@ onUnmounted(() => {
   padding: 24px;
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-  //min-height: 78vh;
   height: 100%;      /* ⭐ 改这里 */
   display: flex;
   flex-direction: column;

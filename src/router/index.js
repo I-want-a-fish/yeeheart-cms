@@ -6,7 +6,7 @@ import AdminLogin from '@/views/admin/AdminLogin.vue'
 const routes = [
   // 登录页（不带布局）
   {
-    path: '/login',
+    path: '/admin/login',  // 确保路径是以 /admin/ 开头
     name: 'AdminLogin',
     component: AdminLogin,
     meta: { title: '登录' }
@@ -14,13 +14,13 @@ const routes = [
 
   // 后台主框架
   {
-    path: '/',
+    path: '/admin',
     component: AdminLayout,
     meta: { requiresAuth: true },
     children: [
       {
         path: '',
-        redirect: '/dashboard'
+        redirect: '/admin/dashboard'
       },
       {
         path: 'dashboard',
@@ -72,7 +72,7 @@ router.beforeEach((to, from, next) => {
   }
 
   if (to.name === 'AdminLogin' && isAuthenticated) {
-    return next('/dashboard')
+    return next('/admin/dashboard')
   }
 
   document.title = `美术馆管理 - ${to.meta.title || '后台'}`

@@ -29,6 +29,7 @@ export default defineConfig(({ mode }) => {
   }
 
   return {
+    base: '/admin/',   // ⚠ 这里加上
     plugins,
     css: {
       preprocessorOptions: {

@@ -2,7 +2,7 @@
   <a-drawer
       :title="isEdit ? '编辑画作' : '新增画作'"
       :width="600"
-      v-model:open="visible"
+      v-model:visible="visible"
       destroyOnClose
   >
     <a-form
